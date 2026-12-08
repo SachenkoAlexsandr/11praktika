@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Деплой.Практика — публикация сайта в интернете</title>
+  <meta name="description" content="Пошаговая практика по деплою сайта: структура проекта, GitHub Pages, Netlify, Vercel, минификация, оптимизация изображений и проверка качества.">
+  <meta name="keywords" content="деплой, публикация сайта, GitHub Pages, Netlify, Vercel, веб-разработка, практика">
+  <meta name="author" content="Студент">
+  <meta name="theme-color" content="#12355b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Деплой.Практика — публикация сайта в интернете">
+  <meta property="og:description" content="Готовый проект для практического занятия: структура, оптимизация и публикация сайта.">
+  <meta property="og:image" content="images/hero.webp">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Деплой.Практика">
+  <meta name="twitter:description" content="Практика по публикации сайта: от структуры папок до GitHub Pages.">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" as="style">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="На главную">
+        <svg class="logo__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2c3 2.5 4 6 4 9l3 4-4-1.5C14 15 13 16 12 16s-2-1-3-2.5L5 15l3-4c0-3 1-6.5 4-9z" fill="currentColor"/>
+          <path d="M9 18c1 1.5 2 2 3 2s2-.5 3-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">Деплой<span class="logo__accent">.Практика</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#steps">Этапы</a>
+        <a class="nav__link" href="#services">Сервисы</a>
+        <a class="nav__link" href="#checklist">Чек-лист</a>
+        <a class="nav__link" href="#contact">Контакты</a>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__kicker">Практическое занятие №11</p>
+          <h1 class="hero__title">Публикуем сайт в интернете за один день</h1>
+          <p class="hero__text">Готовый учебный проект: продуманная структура папок, минифицированные стили и скрипты, сжатые изображения в формате WebP и полный чек-лист перед публикацией на GitHub Pages.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#steps">Смотреть этапы</a>
+            <a class="btn btn--ghost" href="#checklist">Чек-лист оптимизации</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>0</strong> ошибок в валидаторе W3C</li>
+            <li><strong>3</strong> сервиса для публикации</li>
+            <li><strong>100</strong> адаптивных пикселей из 100</li>
+          </ul>
+        </div>
+        <figure class="hero__media">
+          <img src="images/hero.webp" alt="Иллюстрация: запуск сайта на сервер — ракета взлетает с монитора с кодом" width="880" height="660" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Этапы -->
+    <section class="section" id="steps">
+      <div class="container">
+        <h2 class="section__title">Три этапа деплоя</h2>
+        <p class="section__lead">От локальной папки до публичной ссылки — каждый шаг проверен и повторяем.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card__num" aria-hidden="true">01</div>
+            <h3 class="card__title">Подготовка проекта</h3>
+            <p class="card__text">Логичная структура папок: index.html в корне, отдельные css/, js/ и images/. Проверяем все пути и ссылки внутри HTML.</p>
+          </article>
+          <article class="card">
+            <div class="card__num" aria-hidden="true">02</div>
+            <h3 class="card__title">Оптимизация файлов</h3>
+            <p class="card__text">Минификация CSS и JS, сжатие изображений через TinyPNG и конвертация в WebP, lazy loading для картинок ниже первого экрана.</p>
+          </article>
+          <article class="card">
+            <div class="card__num" aria-hidden="true">03</div>
+            <h3 class="card__title">Публикация и проверка</h3>
+            <p class="card__text">GitHub Pages, Netlify или Vercel. Затем — проверка в DevTools, Lighthouse и W3C Validator, исправление ошибок до нуля.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Сервисы -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <h2 class="section__title">Где разместить сайт</h2>
+        <p class="section__lead">Три бесплатных сервиса, которые подходят для учебного и портфолио-проектов.</p>
+        <div class="services">
+          <article class="service">
+            <img class="service__img" src="images/github.webp" alt="Логотип-иллюстрация GitHub Pages — публикация из репозитория" width="640" height="400" loading="lazy">
+            <h3 class="service__title">GitHub Pages</h3>
+            <p class="service__text">Статический хостинг прямо из репозитория. Settings → Pages → Source: main → /root. Ссылка вида имя.github.io/проект.</p>
+            <a class="service__link" href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">Открыть pages.github.com
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="service">
+            <img class="service__img" src="images/netlify.webp" alt="Иллюстрация Netlify — автоматическая сборка и публикация сайта" width="640" height="400" loading="lazy">
+            <h3 class="service__title">Netlify</h3>
+            <p class="service__text">New site from Git — сервис сам собирает проект и публикует. Автодеплой при каждом push в репозиторий.</p>
+            <a class="service__link" href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer">Открыть netlify.com
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <article class="service">
+            <img class="service__img" src="images/vercel.webp" alt="Иллюстрация Vercel — мгновенный деплой фронтенд-проекта" width="640" height="400" loading="lazy">
+            <h3 class="service__title">Vercel</h3>
+            <p class="service__text">Import Project → Deploy. Оптимизация из коробки: сжатие, CDN, HTTPS. Подходит и для проектов на сборщике Vite.</p>
+            <a class="service__link" href="https://vercel.com/" target="_blank" rel="noopener noreferrer">Открыть vercel.com
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Чек-лист -->
+    <section class="section" id="checklist">
+      <div class="container checklist__inner">
+        <div>
+          <h2 class="section__title">Чек-лист перед публикацией</h2>
+          <p class="section__lead">Пройдите по пунктам — и сайт будет быстрым, валидным и удобным на любом устройстве.</p>
+          <a class="btn btn--primary" href="#contact">Задать вопрос</a>
+        </div>
+        <ul class="checklist">
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>Все изображения сжаты и переведены в WebP, у каждого есть атрибут alt</li>
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>CSS и JS минифицированы, скрипты подключены перед закрывающим body</li>
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>Мета-теги title, description, Open Graph и Twitter Card заполнены</li>
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>Favicon подключён, структура заголовков h1–h3 иерархична</li>
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>Ноль ошибок в Console DevTools и ноль ошибок в W3C Validator</li>
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>Адаптив проверен на 375, 768, 1024 и 1440 пикселях</li>
+          <li class="checklist__item"><span class="checklist__icon" aria-hidden="true">✓</span>Lighthouse: Performance, Accessibility и SEO не ниже 80 баллов</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <h2 class="section__title">Остались вопросы?</h2>
+          <p class="section__lead">Напишите сообщение — форма проверяет поля и показывает результат прямо на странице.</p>
+          <p class="contact__note">Это учебная форма: данные никуда не отправляются, они проверяются только в браузере.</p>
+        </div>
+        <form class="form" id="feedback-form" novalidate>
+          <div class="form__field">
+            <label class="form__label" for="name">Ваше имя</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Иван" autocomplete="name" required minlength="2">
+            <span class="form__error" id="name-error" aria-live="polite"></span>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="email">Электронная почта</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="ivan@example.com" autocomplete="email" required>
+            <span class="form__error" id="email-error" aria-live="polite"></span>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="message">Сообщение</label>
+            <textarea class="form__input form__input--area" id="message" name="message" placeholder="Расскажите, что не получается с деплоем…" required minlength="10"></textarea>
+            <span class="form__error" id="message-error" aria-live="polite"></span>
+          </div>
+          <button class="btn btn--primary form__submit" type="submit">Отправить сообщение</button>
+          <p class="form__success" id="form-success" role="status" hidden>Спасибо! Сообщение проверено и готово к отправке.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">© <span id="year">2026</span> Деплой.Практика — учебный проект по публикации сайтов.</p>
+      <a class="footer__up" href="#top" aria-label="Наверх">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/script.min.js" defer></script>
+</body>
+</html>
